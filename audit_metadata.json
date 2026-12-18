@@ -1,0 +1,158 @@
+{
+  "source_repo": "aio-libs/aiohttp",
+  "source_url": "https://github.com/aio-libs/aiohttp",
+  "audit_date": "2026-12-18T09:32:07.587346",
+  "scanner_version": "1.3.0",
+  "findings_count": 18,
+  "severity_breakdown": {
+    "HIGH": 4,
+    "MEDIUM": 2,
+    "CRITICAL": 12
+  },
+  "findings": [
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "examples/token_refresh_middleware.py",
+      "line": 267
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "examples/fake_server.py",
+      "line": 99
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "tests/test_client_ws.py",
+      "line": 320
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "tests/test_helpers.py",
+      "line": 136
+    },
+    {
+      "id": "PY-CRYPTO-001",
+      "name": "Weak hash for security use",
+      "severity": "MEDIUM",
+      "cwe": "CWE-328",
+      "file": "aiohttp/web_ws.py",
+      "line": 323
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 42
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 59
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 128
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 186
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 252
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 289
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_client_exceptions.py",
+      "line": 316
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_web_exceptions.py",
+      "line": 209
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_web_exceptions.py",
+      "line": 262
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_web_exceptions.py",
+      "line": 319
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_web_exceptions.py",
+      "line": 347
+    },
+    {
+      "id": "PY-DESER-001",
+      "name": "Insecure deserialization",
+      "severity": "CRITICAL",
+      "cwe": "CWE-502",
+      "file": "tests/test_web_exceptions.py",
+      "line": 414
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "tests/test_web_request.py",
+      "line": 633
+    }
+  ]
+}
